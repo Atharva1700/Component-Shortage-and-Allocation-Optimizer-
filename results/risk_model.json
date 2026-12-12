@@ -1,0 +1,8 @@
+{
+  "holdout_deliveries": 14889,
+  "late_rate": 0.515,
+  "auc": 0.689,
+  "brier_model": 0.2235,
+  "brier_true_p_oracle": 0.2208,
+  "brier_constant_base_rate": 0.2498
+}

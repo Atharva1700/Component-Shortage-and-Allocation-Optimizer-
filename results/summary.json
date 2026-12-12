@@ -1,0 +1,12 @@
+{
+  "scenarios": 1000,
+  "total_orders": 30000,
+  "missed_fcfs": 9360,
+  "missed_cpsat": 8983,
+  "missed_cpsat_risk": 9002,
+  "reduction_cpsat_vs_fcfs": 0.0403,
+  "reduction_cpsat_risk_vs_fcfs": 0.0382,
+  "scenarios_risk_better_than_fcfs": 329,
+  "scenarios_risk_worse_than_fcfs": 108,
+  "solve_and_score_seconds": 10.1
+}
